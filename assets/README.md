@@ -4,20 +4,12 @@ This directory contains visual assets used to explain the architecture and opera
 
 ## System Architecture
 
-`system_architecture.png`
+The system architecture illustrates the major hardware blocks and their interactions.
 
-Provides a high-level view of the system, showing the soil moisture sensor, AT89C51 microcontroller, LCD, relay, water pump, and power supply.
+![System Architecture](system_architecture.png)
 
 ## Workflow
 
-`workflow.png`
+The workflow illustrates the control sequence followed by the system from sensing the soil condition to controlling the water pump.
 
-Illustrates the control sequence followed by the system:
-
-1. Initialize the microcontroller and LCD.
-2. Read the soil moisture condition.
-3. Determine whether the soil is dry.
-4. Activate or deactivate the relay accordingly.
-5. Control the water pump.
-6. Display the system state on the LCD.
-7. Repeat the monitoring cycle.
+![Automatic Irrigation Workflow](workflow.png)
